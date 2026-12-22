@@ -1,0 +1,7 @@
+/images/
+/output/
+/visualizations/
+__pycache__/
+*.py[cod]
+*.log
+/.vscode/
